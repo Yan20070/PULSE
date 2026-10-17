@@ -1,0 +1,43 @@
+.advantages {
+    min-height: 473px;
+    padding: 70px 0 67px 0;
+    background-color: #F6F6F6;
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    &__icons {
+        margin-top: 71px;
+        width: 950px;
+        display: flex;
+        justify-content: space-between;
+    }
+    &__icon {
+        width: 238px;
+        img {
+            margin: 0 auto;
+            display: block;
+            margin-bottom: 38px;
+        }
+    }
+    &__descr {
+        text-align: center;
+    }
+    &__title {
+        margin-bottom: 20px;
+        font-weight: 700;
+        font-size: 18px;
+        color: $black;
+    }
+    &__text {
+        font-weight: 300;
+        font-size: 14px;
+        line-height: 18px;
+        color: $black;
+        span {
+            color: #FF0000;
+            font-family: 'MuseoModerno-Light';
+        }
+    }
+}
