@@ -1,4 +1,13 @@
-@import 'base/variables';
+@use 'base/variables' as *;
+@use 'blocks/promo';
+@use 'blocks/header';
+@use 'blocks/buttons';
+@use 'blocks/advantages';
+@use 'blocks/title';
+@use 'blocks/consultation';
+@use 'blocks/forms';
+@use 'blocks/carousel';
+@use 'blocks/catalog';
 
 * {
     font-family: 'Museo Sans Cyrl', sans-serif;
@@ -9,11 +18,3 @@
     margin: 0 auto;
 }
 
-@import 'blocks/promo';
-@import 'blocks/header.scss';
-@import 'blocks/buttons';
-@import 'blocks/advantages';
-@import 'blocks/title';
-@import 'blocks/_consultation';
-@import 'blocks/forms';
-@import 'blocks/carousel';
