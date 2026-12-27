@@ -51,6 +51,12 @@
             text-decoration: underline;
             text-transform: uppercase;
             color: #FFFFFF;
+            transition: 0.5s;
+            @media (hover: hover) {
+                &:hover {
+                    text-shadow: 0.4px 0 0;
+                }
+            }
         }
     }
 }

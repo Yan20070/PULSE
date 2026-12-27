@@ -1,0 +1,35 @@
+@use '../base/variables' as *;
+
+.reviews {
+    padding-bottom: 71px;
+    &__item {
+        margin-top: 60px;
+        justify-content: space-between;
+        display: flex;
+        flex-direction: row;
+    }
+    &__img {
+        width: 169px ;
+        height: 169px ;
+    }
+    &__descr {
+        width: 680px;
+    }
+    &__name {
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 18px;
+    }
+    &__number {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 22px;
+        color: #646464;
+    }
+    &__descr {
+        margin-top: 34px;
+        font-weight: 300;
+        font-size: 16px;
+        line-height: 24px;
+    }
+}

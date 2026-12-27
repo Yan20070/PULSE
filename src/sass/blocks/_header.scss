@@ -24,11 +24,17 @@
     }
     &__phone {
         display: block;
-        font-weight: 700;
+        font-family: 'MuseoModerno';
         font-size: 18px;
         line-height: 18px;
         text-decoration: none;
         color: #FFFFFF;
+        transition: 0.5s;
+        @media (hover: hover) {
+            &:hover {
+                text-decoration: underline;
+            }
+        }
     }
     &__contacts {
         display: flex;
